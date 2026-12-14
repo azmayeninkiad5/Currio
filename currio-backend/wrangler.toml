@@ -1,0 +1,12 @@
+# Currio backend on Cloudflare Workers (free plan, no card).
+# Deploy from this folder:  npx wrangler deploy
+# The KV namespace id is filled in after:
+#   npx wrangler kv namespace create CURRIO_KV
+name = "currio"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "CURRIO_KV"
+id = "14a598092173472a99ada68f3446a55b"

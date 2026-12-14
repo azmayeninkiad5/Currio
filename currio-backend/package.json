@@ -1,0 +1,16 @@
+{
+  "description": "Currio currency converter backend: live rates, history, favorites, settings, alerts.",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "currio-backend",
+  "optionalDependencies": {
+    "pg": "^8.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "version": "1.0.0"
+}
